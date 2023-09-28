@@ -127,6 +127,8 @@ ExecStart=/bin/bash -c 'PATH=${PATH}:/home/pwsyncher/.local/bin poetry run pytho
 KillMode=process
 KillSignal=SIGTERM
 TimeoutStopSec=5min
+Restart=on-success
+RestartSec=120s
 
 [Install]
 WantedBy=multi-user.target
